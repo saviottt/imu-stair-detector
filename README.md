@@ -1,16 +1,3 @@
-# stair
+# imu-stair-detector
 
-A new Flutter project.
-
-## Getting Started
-
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+An experimental Flutter application that uses smartphone IMU sensors—including the accelerometer, gyroscope, and magnetometer—to detect stair ascent and descent in real time. Designed as a proof of concept for indoor navigation and activity recognition using sensor fusion techniques.
